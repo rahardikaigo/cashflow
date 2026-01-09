@@ -681,7 +681,7 @@
 </head>
 <body>
     <div class="header">
-        <h1>💰 Arus Kas Harian</h1>
+        <h1>Arus Kas Harian</h1>
         <p>Kelola keuangan Anda dengan mudah dan efisien</p>
     </div>
 
@@ -746,10 +746,10 @@
                     </div>
                     <div class="btn-group">
                         <button type="submit" class="btn btn-primary">
-                            <span>💾</span> Simpan Transaksi
+                            </span> Simpan Transaksi
                         </button>
                         <button type="button" class="btn btn-secondary" onclick="resetForm()">
-                            <span>🔄</span> Reset Form
+                            </span> Reset Form
                         </button>
                     </div>
                 </form>
@@ -857,7 +857,7 @@
                     </div>
 
                     <div class="analysis-card">
-                        <div class="analysis-title">💸 Top Kategori Pengeluaran</div>
+                        <div class="analysis-title">Top Kategori Pengeluaran</div>
                         <div id="topExpenseCategories"></div>
                     </div>
 
@@ -867,7 +867,7 @@
                     </div>
 
                     <div class="analysis-card">
-                        <div class="analysis-title">📈 Tren Bulanan</div>
+                        <div class="analysis-title">Tren Bulanan</div>
                         <div class="analysis-item">
                             <span class="analysis-label">Pemasukan Bulan Ini</span>
                             <span class="analysis-value" id="monthlyIncome">Rp 0</span>
@@ -883,7 +883,7 @@
                     </div>
 
                     <div class="analysis-card">
-                        <div class="analysis-title">⚡ Status Keuangan</div>
+                        <div class="analysis-title">Status Keuangan</div>
                         <div id="financialHealth"></div>
                     </div>
                 </div>
@@ -1439,23 +1439,23 @@
             let status, color, message;
 
             if (savingRatio >= 30) {
-                status = '🌟 Sangat Baik';
+                status = 'Sangat Baik';
                 color = '#28a745';
                 message = 'Anda berhasil menabung lebih dari 30% pendapatan!';
             } else if (savingRatio >= 20) {
-                status = '✅ Baik';
+                status = 'Baik✔';
                 color = '#20c997';
                 message = 'Rasio tabungan Anda cukup baik.';
             } else if (savingRatio >= 10) {
-                status = '⚠️ Cukup';
+                status = 'Cukup';
                 color = '#ffc107';
                 message = 'Coba tingkatkan rasio tabungan Anda.';
             } else if (savingRatio > 0) {
-                status = '⚠️ Perlu Perhatian';
+                status = 'Perlu Perhatian❗';
                 color = '#fd7e14';
                 message = 'Pengeluaran Anda cukup tinggi. Pertimbangkan untuk berhemat.';
             } else {
-                status = '❌ Buruk';
+                status = 'Buruk❌';
                 color = '#dc3545';
                 message = 'Pengeluaran melebihi pemasukan! Segera evaluasi keuangan Anda.';
             }
